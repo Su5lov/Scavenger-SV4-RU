@@ -16,8 +16,11 @@ components. Their original rights and licenses continue to apply.
 Original game: Scavenger SV-4, (c) 2018 Deric Ruhl / HoroArch.
 Game code and artwork remain the property of their original authors.
 This unofficial localization requires the separately installed game.
-Executable patches are applied locally to the supported Steam files;
-the game is not included as a standalone copy. No endorsement is implied.
+The installer applies patches locally to supported Steam files. The
+NoSetup ZIP contains modified game executables, the translated manual
+and adapted resources, including original artwork in the four texture
+bundles. Neither package is a standalone copy of the game. No endorsement
+is implied.
 
 SV4 Terminal is derived from Terminus Font 4.49, by Dimitar Zhekov,
 under the SIL Open Font License 1.1. Modified atlas name: SV4 Terminal.
@@ -27,6 +30,7 @@ and in the ZIP package. https://terminus-font.sourceforge.net/
 Manual fonts: DejaVu 2.37. See Licenses/Manual-DejaVu-LICENSE.txt.
 https://dejavu-fonts.github.io/
 
+UPX is only included with the installer. The NoSetup ZIP does not use it.
 UPX 5.2.1 is an unmodified, separate executable used only to unpack the
 locally installed original Scavenger.exe. UPX is free software under the
 GNU General Public License with the UPX special exception. Its complete
